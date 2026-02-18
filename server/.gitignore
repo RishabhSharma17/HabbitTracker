@@ -1,0 +1,15 @@
+# python
+__pycache__/
+*.pyc
+
+# virtual env
+.venv/
+
+# env vars
+.env
+
+# editor
+.vscode/
+
+# alembic
+alembic/versions/
